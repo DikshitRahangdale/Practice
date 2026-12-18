@@ -3,13 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="DatePicker.CreateReuasbaleDtae">
+      <class name="Dropdowns.HandleDropdown">
         <methods>
-          <include name="handleDate"/>
-          <include name="afterClass"/>
+          <include name="handleDropdown"/>
           <include name="beforeClass"/>
+          <include name="afterClass"/>
         </methods>
-      </class> <!-- DatePicker.CreateReuasbaleDtae -->
+      </class> <!-- Dropdowns.HandleDropdown -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
