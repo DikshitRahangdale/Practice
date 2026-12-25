@@ -1,6 +1,12 @@
 package Javascriptexecutor;
 
+import java.io.File;
+import java.io.IOException;
+
+import org.apache.commons.io.FileUtils;
 import org.openqa.selenium.By;
+import org.openqa.selenium.OutputType;
+import org.openqa.selenium.TakesScreenshot;
 import org.openqa.selenium.WebElement;
 import org.testng.annotations.Test;
 
@@ -8,7 +14,7 @@ import Driver.DriverSetup;
 
 public class ScrollPage extends DriverSetup {
 	@Test
-	public void scrollbypixel() throws InterruptedException {
+	public void scrollbypixel() throws InterruptedException, IOException {
 
 		driver.get("https://testautomationpractice.blogspot.com/");
 
@@ -31,5 +37,10 @@ public class ScrollPage extends DriverSetup {
 		js.executeScript("window.scrollTo(0,document.body.scrollHeight);");
 		Thread.sleep(2000);
 		js.executeScript("window.scrollTo(0,-document.body.scrollHeight);");
+		
+		TakesScreenshot ts=(TakesScreenshot)driver;
+		File file=ts.getScreenshotAs(OutputType.FILE);
+		File src=new File("C:\\Users\\ADMIN\\Pictures\\Screenshots\\testNg.jpg");
+		FileUtils.copyFile(file, src);
 	}
 }

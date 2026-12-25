@@ -1,0 +1,8 @@
+<suite name="parallel" thread-count="3" parallel="methods">
+	<test name="parallel">
+
+		<classes>
+			<class name="LeetCodeTest.GrouppingTest" />
+		</classes>
+	</test>
+</suite>

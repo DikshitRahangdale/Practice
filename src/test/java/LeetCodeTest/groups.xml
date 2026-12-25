@@ -1,0 +1,13 @@
+<suite name="Groups" thread-count="3">
+	<test name="groupping">
+
+		<groups>
+			<run>
+				<include name="Test" />
+			</run>
+		</groups>
+		<classes>
+			<class name="LeetCodeTest.GrouppingTest" />
+		</classes>
+	</test>
+</suite>
